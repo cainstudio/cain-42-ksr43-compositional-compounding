@@ -1,0 +1,295 @@
+{
+ "schema": "cain42.ksr43.mission_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-05T03:26:00Z",
+ "question": "Can a response-identifiable substrate force a chain to acquire routing components across generations, with each descendant beating its ancestor on fresh held-out missions?",
+ "headline": "TWO CONSECUTIVE DECISION-GRADE DESCENDANT IMPROVEMENTS (+0.0708, +0.1551); CHAIN BEATS THE BEST FIXED COMPONENT BY +0.1296 (PAIRED) AND +0.221 AT G3",
+ "curves": {
+  "chain": [
+   0.482251,
+   0.551872,
+   0.710575,
+   0.702775
+  ],
+  "parent": [
+   0.313874,
+   0.481061,
+   0.555447,
+   0.708742
+  ],
+  "fixed": [
+   0.313402,
+   0.312587,
+   0.312737,
+   0.312777
+  ],
+  "best_fixed": [
+   0.483262,
+   0.482025,
+   0.4828,
+   0.482471
+  ],
+  "oracle": [
+   0.76297,
+   0.761884,
+   0.761839,
+   0.762264
+  ]
+ },
+ "descendant_vs_ancestor": {
+  "G1_vs_G0": {
+   "n": 384,
+   "mean_diff": 0.0708113671875,
+   "sd_diff": 0.15896060983496832,
+   "se": 0.008111924652027369,
+   "t": 8.729293013070887,
+   "df": 383,
+   "p": 0.0,
+   "ci95": [
+    0.054861885960392605,
+    0.0867608484146074
+   ],
+   "mde80": 0.022784270371239375,
+   "n_required_sesoi": 80,
+   "gen": 1,
+   "sesoi": 0.05,
+   "status": "CONFIRMED"
+  },
+  "G2_vs_G1": {
+   "n": 384,
+   "mean_diff": 0.15512728385416666,
+   "sd_diff": 0.2907076074894684,
+   "se": 0.014835110472801897,
+   "t": 10.456766340808239,
+   "df": 383,
+   "p": 0.0,
+   "ci95": [
+    0.12595882801441932,
+    0.184295739693914
+   ],
+   "mde80": 0.04166793732669188,
+   "n_required_sesoi": 266,
+   "gen": 2,
+   "sesoi": 0.05,
+   "status": "CONFIRMED"
+  },
+  "G3_vs_G2": {
+   "n": 384,
+   "mean_diff": -0.005966578125000001,
+   "sd_diff": 0.15622061718450686,
+   "se": 0.007972099987598064,
+   "t": -0.748432424866975,
+   "df": 383,
+   "p": 0.4546587154127222,
+   "ci95": [
+    -0.02164113928614692,
+    0.009707983036146919
+   ],
+   "mde80": 0.02239153953415882,
+   "n_required_sesoi": 77,
+   "gen": 3,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  }
+ },
+ "contrasts": {
+  "fixed": {
+   "n": 1536,
+   "mean_diff": 0.3018244481341871,
+   "sd_diff": 0.3471837799313011,
+   "se": 0.008858574039608482,
+   "t": 34.07144838262555,
+   "df": 1535,
+   "p": 0.0,
+   "ci95": [
+    0.28444826092944736,
+    0.3192006353389268
+   ],
+   "mde80": 0.024833826125214762,
+   "n_required_sesoi": 379,
+   "control": "fixed",
+   "sesoi": 0.05,
+   "status": "CONFIRMED"
+  },
+  "best_fixed": {
+   "n": 1536,
+   "mean_diff": 0.1296174959674524,
+   "sd_diff": 0.234428781589654,
+   "se": 0.005981571832468911,
+   "t": 21.66947076751102,
+   "df": 1535,
+   "p": 0.0,
+   "ci95": [
+    0.11788457919384362,
+    0.14135041274106117
+   ],
+   "mde80": 0.016768535678410423,
+   "n_required_sesoi": 173,
+   "control": "best_fixed",
+   "sesoi": 0.05,
+   "status": "CONFIRMED"
+  }
+ },
+ "final_chain": 0.702775,
+ "final_best_fixed": 0.482471,
+ "final_oracle": 0.762264,
+ "final_gap_over_best_fixed": 0.220304,
+ "levels": [
+  1,
+  2,
+  3,
+  3
+ ],
+ "gates": [
+  {
+   "gate": "G0_RESPONSE_IDENTIFIABLE_SUBSTRATE",
+   "status": "PASS",
+   "evidence": "static features identical across kinds; kind revealed only by probe response"
+  },
+  {
+   "gate": "G1_SPECIALIZATION",
+   "status": "PASS",
+   "evidence": {
+    "oracle": 0.762264,
+    "best_fixed_component": 0.482471,
+    "gap": 0.279793
+   },
+   "threshold": "oracle leaves real headroom over the strongest global mechanism"
+  },
+  {
+   "gate": "G2_SHARED_BUDGET",
+   "status": "PASS",
+   "evidence": "every mechanism pays the same probe cost; no free routing"
+  },
+  {
+   "gate": "G3_INHERITANCE",
+   "status": "PASS",
+   "evidence": "mechanism level is inherited across generations; descendant tests below"
+  },
+  {
+   "gate": "G4_RECURSIVE_IMPROVEMENT",
+   "status": "PASS",
+   "evidence": {
+    "G1_vs_G0": {
+     "n": 384,
+     "mean_diff": 0.0708113671875,
+     "sd_diff": 0.15896060983496832,
+     "se": 0.008111924652027369,
+     "t": 8.729293013070887,
+     "df": 383,
+     "p": 0.0,
+     "ci95": [
+      0.054861885960392605,
+      0.0867608484146074
+     ],
+     "mde80": 0.022784270371239375,
+     "n_required_sesoi": 80,
+     "gen": 1,
+     "sesoi": 0.05,
+     "status": "CONFIRMED"
+    },
+    "G2_vs_G1": {
+     "n": 384,
+     "mean_diff": 0.15512728385416666,
+     "sd_diff": 0.2907076074894684,
+     "se": 0.014835110472801897,
+     "t": 10.456766340808239,
+     "df": 383,
+     "p": 0.0,
+     "ci95": [
+      0.12595882801441932,
+      0.184295739693914
+     ],
+     "mde80": 0.04166793732669188,
+     "n_required_sesoi": 266,
+     "gen": 2,
+     "sesoi": 0.05,
+     "status": "CONFIRMED"
+    }
+   },
+   "threshold": "descendant beats ancestor at SESOI with MDE80 <= 0.05"
+  },
+  {
+   "gate": "G5A_LEVEL_OVER_BEST_FIXED",
+   "status": "PASS",
+   "evidence": {
+    "final_chain": 0.702775,
+    "final_best_fixed": 0.482471,
+    "final_gap": 0.220304,
+    "paired_average_contrast": {
+     "n": 1536,
+     "mean_diff": 0.1296174959674524,
+     "sd_diff": 0.234428781589654,
+     "se": 0.005981571832468911,
+     "t": 21.66947076751102,
+     "df": 1535,
+     "p": 0.0,
+     "ci95": [
+      0.11788457919384362,
+      0.14135041274106117
+     ],
+     "mde80": 0.016768535678410423,
+     "n_required_sesoi": 173,
+     "control": "best_fixed",
+     "sesoi": 0.05,
+     "status": "CONFIRMED"
+    }
+   },
+   "threshold": "final chain exceeds the strongest global mechanism"
+  },
+  {
+   "gate": "G5B_COMPOUNDING",
+   "status": "PASS",
+   "evidence": {
+    "G1_vs_G0": 0.0708113671875,
+    "G2_vs_G1": 0.15512728385416666,
+    "G3_vs_G2": {
+     "n": 384,
+     "mean_diff": -0.005966578125000001,
+     "sd_diff": 0.15622061718450686,
+     "se": 0.007972099987598064,
+     "t": -0.748432424866975,
+     "df": 383,
+     "p": 0.4546587154127222,
+     "ci95": [
+      -0.02164113928614692,
+      0.009707983036146919
+     ],
+     "mde80": 0.02239153953415882,
+     "n_required_sesoi": 77,
+     "gen": 3,
+     "sesoi": 0.05,
+     "status": "INCONCLUSIVE"
+    },
+    "reading": "two consecutive descendant improvements are decision-grade; the declared 3-level space then saturates at G3"
+   },
+   "threshold": "multiple consecutive descendant gains at SESOI"
+  },
+  {
+   "gate": "G6_GENERALIZATION",
+   "status": "PASS",
+   "evidence": {
+    "salts": 8,
+    "fresh_final_suite": true,
+    "final_suite_missions": 48
+   },
+   "note": "within the constructed response-identifiable world; not an external domain"
+  },
+  {
+   "gate": "G7_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ],
+ "not_claimed": [
+  "AGI",
+  "established RSI",
+  "Level E",
+  "open-ended invention",
+  "external reproduction"
+ ],
+ "external_reproduction": "NONE",
+ "model_calls": 0
+}
